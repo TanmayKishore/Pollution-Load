@@ -1,0 +1,32 @@
+ENVIRONMENTAL IMPACT ASSESSMENT (EIA) POLLUTION LOAD SURVEY REPORT
+FACILITY: Novus Life Sciences & Specialty Intermediates Ltd.
+SECTOR: Synthetic Organic Chemicals & Active Pharmaceutical Ingredients (APIs)
+LOCATION: Dahej Industrial Estate, Bharuch, Gujarat
+
+1. PRODUCTS & PROCESS WASTEWATER GENERATION:
+- Product Line 1: Ciprofloxacin Hydrochloride (Bulk Drug Active) manufactured at 50.00 MT/Month. Process effluent generation is 4.50 KL/Day with Total Hardness of 6500 mg/L and estimated Pollution Load of 42.80 KG/Day.
+- Product Line 2: Paracetamol (Acetaminophen) with production capacity of 120.00 MT/Month. Generates 3.20 KL/Day of process wastewater having Total Hardness of 3100 mg/L and Pollution Load of 18.50 KG/Day.
+- Product Line 3: 2-Chloro-5-Nitrobenzoic Acid (Specialty Intermediate) manufactured at 35.00 MT/Month. Process wastewater volume is 1.80 KL/Day with Total Hardness of 8200 mg/L and Pollution Load of 24.10 KG/Day.
+
+2. UTILITIES WATER CONSUMPTION & WASTEWATER:
+- Thermic Fluid Heater Blowdown: Generates 0.40 KL/Day with Total Hardness of 45 mg/L and Pollution Load of 0.01 KG/Day.
+- Cooling Tower Blowdown (Utility Recirculation): Continuous bleed-off of 2.10 KL/Day with Total Hardness of 55 mg/L and Pollution Load of 0.08 KG/Day.
+- Reactor Vessel & Floor Washing: Washwater effluent volume of 2.50 KL/Day with Total Hardness of 1800 mg/L and Pollution Load of 5.50 KG/Day.
+
+3. AIR EMISSION STACKS & APCM:
+- Stack 1: Attached to Coal/Biomass Fired Steam Boiler (Capacity 4.0 TPH). Stack height is 35.0 meters, operating 24 hours daily. Air Pollution Control Measure is Cyclone Separator + Bag Filter + Adequate Stack Height. Flue gas flow rate is 0.850 m3/Sec:
+  * PM: 120 mg/Nm3 (Emission Load = 8.81 Kg/day)
+  * SO2: 180 mg/Nm3 (Emission Load = 13.22 Kg/day)
+  * NOx: 75 mg/Nm3 (Emission Load = 5.51 Kg/day)
+- Stack 2: Attached to Process Scrubber Vent for Bromination & Chlorination Reactor Unit. Stack height is 18.0 meters, operating 16 hours daily with Two-Stage Alkali Venturi Scrubber. Flue gas flow rate is 0.220 m3/Sec:
+  * PM: 50 mg/Nm3 (Emission Load = 0.63 Kg/day)
+  * SO2: 85 mg/Nm3 (Emission Load = 1.08 Kg/day)
+  * NOx: 40 mg/Nm3 (Emission Load = 0.51 Kg/day)
+- Stack 3: Standby DG Set (750 kVA). Stack height is 6.5 meters, operating 1.5 hours daily with Acoustic Enclosure:
+  * PM: 65 mg/Nm3 (Emission Load = 0.02 Kg/day)
+  * SO2: 40 mg/Nm3 (Emission Load = 0.01 Kg/day)
+
+4. HAZARDOUS WASTE STREAMS:
+- Process Waste: Spent Solvent & Distillation Heavy Residue from Ciprofloxacin & Paracetamol purification stages (totaling 170.00 MT/Month production), generating 38.50 MT/Annum under Schedule I / Category 20.3.
+- ETP Sludge: Effluent Treatment Plant (Physicochemical + Biological Treatment + MVR) treating 14.50 KLD total wastewater, generating 0.35 MT/Day (0.024 MT/KL) of chemical and biological sludge, amounting to 127.75 MT/YEAR under Schedule I / Category 35.3.
+- Contaminated Filter Media & Spent Activated Carbon: Originating from product decolorization and filtration, generating 4.20 MT/Year under Schedule I / Category 36.2.

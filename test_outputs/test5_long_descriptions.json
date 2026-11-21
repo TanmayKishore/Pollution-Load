@@ -1,0 +1,67 @@
+{
+  "report_title": "POLLUTION LOAD ESTIMATION",
+  "wastewater_load": {
+    "applicable": true,
+    "products": [
+      {
+        "sr_no": "1.",
+        "name": "Specialty Highly-Reactive Polymerized Blue Dye Salt Complex (Formulation Grade Alpha-Prime-99% Purity)",
+        "production_mt_per_month": "150.75",
+        "ww_generation_kl_per_mt": "12.450",
+        "ww_generation_kl_per_day": "62.55",
+        "total_hardness_mg_per_l": "18450",
+        "pollution_load_kg_per_day": "1154.05"
+      }
+    ]
+  },
+  "air_pollution_load": {
+    "applicable": true,
+    "sources": [
+      {
+        "sr_no": "1",
+        "source_name": "Fluidized Bed Combustion (FBC) Biomass & Multi-Fuel Industrial Boiler with Integral Economizer (10.0 TPH Capacity) (Proposed Expansion Unit)",
+        "stack_height_m": "45.0",
+        "working_hours": "24",
+        "apcm": "High-Efficiency Multi-Cyclone Dust Collector followed by Pulse-Jet Bag Filter System with PTFE Laminated Bags and Adequate Stack Height (45m)",
+        "flow_rate_m3_per_sec": "3.850",
+        "pollutants": [
+          {
+            "pollutant_name": "Particulate Matter (PM10/PM2.5)",
+            "emission_mg_per_nm3": "50.0",
+            "emission_load_kg_per_day": "16.63"
+          },
+          {
+            "pollutant_name": "Sulfur Dioxide (SO2)",
+            "emission_mg_per_nm3": "120.0",
+            "emission_load_kg_per_day": "39.92"
+          },
+          {
+            "pollutant_name": "Oxides of Nitrogen (NOx)",
+            "emission_mg_per_nm3": "85.0",
+            "emission_load_kg_per_day": "28.27"
+          }
+        ]
+      }
+    ]
+  },
+  "hazardous_waste_load": {
+    "applicable": true,
+    "subsections": [
+      {
+        "type": "process",
+        "title": "1.  From Process:",
+        "records": [
+          {
+            "sr_no": "1",
+            "product": "Multi-Step Organic Intermediate Synthesis Mixture: Chlorinated Hydrocarbon Purification Stage",
+            "production_mt_per_month": "420.50",
+            "hazardous_waste_name": "Concentrated Toxic Organic Residues, Heavy Ends, and Carbon Filtration Slurry containing trace heavy metals",
+            "category_schedule": "Schedule I / Category 20.3 & Schedule II / Class A",
+            "qty_hw_mt_per_mt": "0.0125",
+            "qty_hw_mt_per_annum": "63.08"
+          }
+        ]
+      }
+    ]
+  }
+}

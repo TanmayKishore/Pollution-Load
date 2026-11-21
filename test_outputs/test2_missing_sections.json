@@ -1,0 +1,65 @@
+{
+  "report_title": "POLLUTION LOAD ESTIMATION",
+  "report_description": "The pollution load for water, Air and Hazardous waste is estimated considering worst-case scenario.",
+  "wastewater_load": {
+    "applicable": false,
+    "heading": "Waste water pollution Load:",
+    "products": []
+  },
+  "air_pollution_load": {
+    "applicable": true,
+    "heading": "Air Pollution Load:",
+    "subheading": "Qualitative:",
+    "sources": [
+      {
+        "sr_no": "1",
+        "source_name": "Boiler (3.0 TPH)",
+        "stack_height_m": "30",
+        "working_hours": "24",
+        "apcm": "Multi Cyclone Separator + Bag Filter",
+        "flow_rate_m3_per_sec": "0.75",
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": "120",
+            "emission_load_kg_per_day": "7.77"
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": "180",
+            "emission_load_kg_per_day": "11.66"
+          }
+        ]
+      }
+    ]
+  },
+  "hazardous_waste_load": {
+    "applicable": true,
+    "heading": "Hazardous waste Pollution Load:",
+    "subsections": [
+      {
+        "type": "process",
+        "title": "1.  From Process:",
+        "applicable": false,
+        "records": []
+      },
+      {
+        "type": "etp",
+        "title": "2.  Hazardous waste from ETP",
+        "applicable": true,
+        "records": [
+          {
+            "sr_no": "1",
+            "treatment_name": "ETP Primary & Secondary",
+            "hazardous_waste_name": "ETP Sludge",
+            "category_schedule": "SCH.I / 35.3",
+            "wastewater_qty_kld": "12.5",
+            "sludge_qty_mt_per_day": "0.25",
+            "sludge_qty_mt_per_kl": "0.02",
+            "sludge_qty_mt_per_year": "91.25"
+          }
+        ]
+      }
+    ]
+  }
+}

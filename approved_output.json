@@ -1,0 +1,263 @@
+{
+  "report_title": "POLLUTION LOAD ESTIMATION",
+  "report_description": "The pollution load for water, Air and Hazardous waste is estimated considering worst-case scenario.",
+  "wastewater_load": {
+    "applicable": true,
+    "heading": "Waste water pollution Load:",
+    "products": [
+      {
+        "sr_no": "1.",
+        "name": "Reactive Dyes -\nReactive Red ME6BL",
+        "production_mt_per_month": 20,
+        "ww_generation_kl_per_mt": 3.41,
+        "ww_generation_kl_per_day": 2.27,
+        "total_hardness_mg_per_l": 10335,
+        "pollution_load_kg_per_day": 23.46
+      },
+      {
+        "sr_no": "2.",
+        "name": "Disperse Dyes -\nDisperse Blue 2BLN",
+        "production_mt_per_month": 15.5,
+        "ww_generation_kl_per_mt": 2.85,
+        "ww_generation_kl_per_day": 1.47,
+        "total_hardness_mg_per_l": 4200,
+        "pollution_load_kg_per_day": 6.17
+      },
+      {
+        "sr_no": "3.",
+        "name": "Specialty Chemical Intermediate Alpha-9",
+        "production_mt_per_month": 8.0,
+        "ww_generation_kl_per_mt": null,
+        "ww_generation_kl_per_day": 0.55,
+        "total_hardness_mg_per_l": null,
+        "pollution_load_kg_per_day": 1.85
+      }
+    ],
+    "utilities": [
+      {
+        "sr_no": "4.",
+        "name": "Boiler Blowdown",
+        "production_mt_per_month": "--",
+        "ww_generation_kl_per_mt": "--",
+        "ww_generation_kl_per_day": 0.62,
+        "total_hardness_mg_per_l": 30,
+        "pollution_load_kg_per_day": 0.02
+      },
+      {
+        "sr_no": "5.",
+        "name": "Cooling Tower Bleed-off",
+        "production_mt_per_month": "--",
+        "ww_generation_kl_per_mt": "--",
+        "ww_generation_kl_per_day": 1.0,
+        "total_hardness_mg_per_l": 48,
+        "pollution_load_kg_per_day": 0.05
+      },
+      {
+        "sr_no": "6.",
+        "name": "Equipment & Floor Washing",
+        "production_mt_per_month": "--",
+        "ww_generation_kl_per_mt": "--",
+        "ww_generation_kl_per_day": 1.5,
+        "total_hardness_mg_per_l": 2400,
+        "pollution_load_kg_per_day": 3.6
+      }
+    ],
+    "grand_total": {
+      "ww_generation_kl_per_mt": "--",
+      "ww_generation_kl_per_day": 7.41,
+      "total_hardness_mg_per_l": "--",
+      "pollution_load_kg_per_day": 35.15
+    }
+  },
+  "air_pollution_load": {
+    "applicable": true,
+    "heading": "Air Pollution Load:",
+    "subheading": "Qualitative:",
+    "sources": [
+      {
+        "sr_no": "1",
+        "source_name": "Steam Boiler\n(2.0 TPH)\n(Proposed)",
+        "stack_height_m": 30,
+        "working_hours": 24,
+        "apcm": "MCS + Bag filter,\nAdequate Stack Height (30m)",
+        "flow_rate_m3_per_sec": 0.589,
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": 150,
+            "emission_load_kg_per_day": 7.63
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": 262,
+            "emission_load_kg_per_day": 13.33
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": 92,
+            "emission_load_kg_per_day": 4.68
+          }
+        ]
+      },
+      {
+        "sr_no": "2",
+        "source_name": "Hot Air Generator for Spray Dryer\n(3 Lakh Kcal/hr.) (Proposed)",
+        "stack_height_m": 11,
+        "working_hours": 4,
+        "apcm": "Multi Cyclone Separator (MCS)",
+        "flow_rate_m3_per_sec": 0.141,
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": 150,
+            "emission_load_kg_per_day": 0.31
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": 262,
+            "emission_load_kg_per_day": 0.53
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": 92,
+            "emission_load_kg_per_day": 0.19
+          }
+        ]
+      },
+      {
+        "sr_no": "3",
+        "source_name": "D.G. Set (500 kVA)\n(Emergency Standby)",
+        "stack_height_m": 4.5,
+        "working_hours": "0.5 ~ 1.0",
+        "apcm": "Acoustic Enclosure +\nAdequate Stack Height",
+        "flow_rate_m3_per_sec": 0.082,
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": 75,
+            "emission_load_kg_per_day": 0.01
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": 45,
+            "emission_load_kg_per_day": 0.007
+          }
+        ]
+      }
+    ]
+  },
+  "hazardous_waste_load": {
+    "applicable": true,
+    "heading": "Hazardous waste Pollution Load:",
+    "subsections": [
+      {
+        "type": "process",
+        "title": "1.  From Process:",
+        "applicable": true,
+        "records": [
+          {
+            "sr_no": "1",
+            "product": "Auxiliaries &\nChemicals:\nDyeing Auxiliaries",
+            "production_mt_per_month": "350.00",
+            "hazardous_waste_name": "Process\nWaste",
+            "category_schedule": "SCH.I/26.1",
+            "qty_hw_mt_per_mt": "0.005",
+            "qty_hw_mt_per_annum": "21.11"
+          },
+          {
+            "sr_no": "2",
+            "product": "Organic Synthesis\nReaction Mass",
+            "production_mt_per_month": "120.00",
+            "hazardous_waste_name": "Distillation Residue &\nSpent Carbon",
+            "category_schedule": "SCH.I/20.3",
+            "qty_hw_mt_per_mt": "0.002",
+            "qty_hw_mt_per_annum": "2.88"
+          }
+        ]
+      },
+      {
+        "type": "etp",
+        "title": "2.  Hazardous waste from ETP",
+        "applicable": true,
+        "records": [
+          {
+            "sr_no": "1",
+            "treatment_name": "ETP (Primary &\nSecondary)",
+            "hazardous_waste_name": "ETP\nSludge",
+            "category_schedule": "SCH.I/\n35.3",
+            "wastewater_qty_kld": "7.41",
+            "sludge_qty_mt_per_day": "0.15",
+            "sludge_qty_mt_per_kl": "0.02",
+            "sludge_qty_mt_per_year": "54.75 ~ 55"
+          }
+        ]
+      },
+      {
+        "type": "custom",
+        "title": "3.  Hazardous Waste from Ancillary Operations:",
+        "applicable": true,
+        "columns": [
+          {
+            "id": "sr_no",
+            "title": "Sr.\nNo.",
+            "width_in": 0.45,
+            "align": "center"
+          },
+          {
+            "id": "stream_name",
+            "title": "Type of Hazardous Waste",
+            "width_in": 1.7,
+            "align": "left"
+          },
+          {
+            "id": "source",
+            "title": "Source of Generation",
+            "width_in": 1.35,
+            "align": "left"
+          },
+          {
+            "id": "category",
+            "title": "Category as per\nHW Rules",
+            "width_in": 1.05,
+            "align": "center"
+          },
+          {
+            "id": "quantity",
+            "title": "Quantity\n(MT/Year)",
+            "width_in": 0.95,
+            "align": "center"
+          },
+          {
+            "id": "disposal",
+            "title": "Proposed Facility /\nDisposal Mode",
+            "width_in": 1.27,
+            "align": "center"
+          }
+        ],
+        "records": [
+          {
+            "sr_no": "1",
+            "stream_name": "Used / Spent Lubrication Oil",
+            "source": "Machinery & DG Set",
+            "category": "SCH.I / 5.1",
+            "quantity": "1.50",
+            "disposal": "CPCB/SPCB Authorized Re-refiner"
+          },
+          {
+            "sr_no": "2",
+            "stream_name": "Contaminated Cotton Rags & PPE",
+            "source": "Maintenance & Spills",
+            "category": "SCH.I / 33.2",
+            "quantity": "0.60",
+            "disposal": "Incineration at Common HW Facility (CHWIF)"
+          }
+        ]
+      }
+    ]
+  },
+  "_approval_metadata": {
+    "approved_by": "EIA Autonomous Agent",
+    "approval_timestamp": "2026-11-21T14:23:09.730327",
+    "status": "APPROVED"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "report_title": "POLLUTION LOAD ESTIMATION",
+  "hazardous_waste_load": {
+    "applicable": true,
+    "subsections": [
+      {
+        "type": "process",
+        "title": "1.  From Process:",
+        "records": [
+          {
+            "sr_no": "1",
+            "product": "Pigments & Additives",
+            "production_mt_per_month": "100.00",
+            "hazardous_waste_name": "Filtration Residue",
+            "category_schedule": "SCH.I/26.1",
+            "qty_hw_mt_per_mt": "0.002",
+            "qty_hw_mt_per_annum": "2.40"
+          }
+        ]
+      },
+      {
+        "type": "etp",
+        "title": "2.  Hazardous waste from ETP",
+        "records": [
+          {
+            "sr_no": "1",
+            "treatment_name": "ETP",
+            "hazardous_waste_name": "ETP Sludge",
+            "category_schedule": "SCH.I/35.3",
+            "wastewater_qty_kld": "10.0",
+            "sludge_qty_mt_per_day": "0.20",
+            "sludge_qty_mt_per_kl": "0.02",
+            "sludge_qty_mt_per_year": "73.0"
+          }
+        ]
+      },
+      {
+        "type": "custom",
+        "title": "3.  Hazardous Waste from Auxiliary Operations & Maintenance:",
+        "applicable": true,
+        "columns": [
+          {
+            "id": "sr_no",
+            "title": "Sr.\nNo.",
+            "width_in": 0.45,
+            "align": "center"
+          },
+          {
+            "id": "waste_stream",
+            "title": "Type of Ancillary Waste",
+            "width_in": 1.8,
+            "align": "left"
+          },
+          {
+            "id": "source",
+            "title": "Source of Generation",
+            "width_in": 1.4,
+            "align": "left"
+          },
+          {
+            "id": "category",
+            "title": "Category as per\nHW Rules",
+            "width_in": 1.1,
+            "align": "center"
+          },
+          {
+            "id": "quantity",
+            "title": "Quantity\n(MT/Year)",
+            "width_in": 1.0,
+            "align": "center"
+          },
+          {
+            "id": "disposal_method",
+            "title": "Proposed Method of\nManagement / Disposal",
+            "width_in": 1.25,
+            "align": "center"
+          }
+        ],
+        "records": [
+          {
+            "sr_no": "1",
+            "waste_stream": "Used / Spent Lubricating Oil",
+            "source": "Plant Machinery & DG Sets",
+            "category": "SCH.I / 5.1",
+            "quantity": "2.50",
+            "disposal_method": "Registered Recycler / Re-refiner"
+          },
+          {
+            "sr_no": "2",
+            "waste_stream": "Discarded Chemical Containers & Liners",
+            "source": "Raw Material Handling",
+            "category": "SCH.I / 33.1",
+            "quantity": "15.00",
+            "disposal_method": "Decontamination & Authorized Recycler"
+          }
+        ]
+      }
+    ]
+  }
+}

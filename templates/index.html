@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pollution Load Report Generator</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-hover: #1e40af;
+            --success: #15803d;
+            --danger: #b91c1c;
+            --bg-light: #f8fafc;
+            --border: #cbd5e1;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            border: 1px solid var(--border);
+        }
+
+        header {
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 1rem;
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 1.75rem;
+            margin-bottom: 0.25rem;
+        }
+
+        p.subtitle {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .upload-section {
+            background: #f1f5f9;
+            border: 2px dashed #94a3b8;
+            border-radius: 6px;
+            padding: 1.25rem;
+            text-align: center;
+            margin-bottom: 1.25rem;
+            transition: all 0.2s ease;
+        }
+
+        .upload-section.dragover {
+            border-color: var(--primary);
+            background: #e0e7ff;
+        }
+
+        .file-input {
+            display: none;
+        }
+
+        .btn-upload {
+            background-color: #ffffff;
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            padding: 0.4rem 1rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border-radius: 4px;
+            cursor: pointer;
+            display: inline-block;
+            margin-top: 0.5rem;
+        }
+
+        .btn-upload:hover {
+            background-color: #eff6ff;
+        }
+
+        .editor-container {
+            margin-bottom: 1.25rem;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            font-size: 0.95rem;
+        }
+
+        textarea {
+            width: 100%;
+            height: 280px;
+            padding: 0.75rem;
+            font-family: "Courier New", Courier, monospace;
+            font-size: 0.9rem;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            resize: vertical;
+            background: #ffffff;
+            color: #1e293b;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.15);
+        }
+
+        .actions {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        button.btn {
+            padding: 0.6rem 1.4rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        button.btn-validate {
+            background-color: #475569;
+            color: #ffffff;
+        }
+
+        button.btn-validate:hover {
+            background-color: #334155;
+        }
+
+        button.btn-generate {
+            background-color: var(--primary);
+            color: #ffffff;
+        }
+
+        button.btn-generate:hover {
+            background-color: var(--primary-hover);
+        }
+
+        button.btn-secondary {
+            background-color: #f1f5f9;
+            color: #334155;
+            border: 1px solid var(--border);
+        }
+
+        button.btn-secondary:hover {
+            background-color: #e2e8f0;
+        }
+
+        /* Result cards */
+        .status-box {
+            padding: 1rem;
+            border-radius: 6px;
+            margin-bottom: 1rem;
+            display: none;
+        }
+
+        .status-box.success {
+            display: block;
+            background-color: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            color: var(--success);
+        }
+
+        .status-box.error {
+            display: block;
+            background-color: #fef2f2;
+            border: 1px solid #fecaca;
+            color: var(--danger);
+        }
+
+        .status-box h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+        }
+
+        .status-box ul {
+            margin-left: 1.25rem;
+            font-size: 0.9rem;
+        }
+
+        .download-area {
+            background-color: #f8fafc;
+            border: 1px solid #cbd5e1;
+            padding: 1.25rem;
+            border-radius: 6px;
+            text-align: center;
+            display: none;
+            margin-top: 1rem;
+        }
+
+        .download-area.visible {
+            display: block;
+        }
+
+        .btn-download {
+            background-color: var(--success);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.75rem 1.75rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 6px;
+            display: inline-block;
+            margin-top: 0.5rem;
+            transition: background-color 0.2s;
+        }
+
+        .btn-download:hover {
+            background-color: #166534;
+        }
+
+        .loading-spinner {
+            display: none;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-left: 0.5rem;
+        }
+
+        .loading-spinner.active {
+            display: inline-flex;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Pollution Load Report Generator</h1>
+            <p class="subtitle">Generate reference-accurate, editable DOCX Pollution Load Reports from structured industry JSON data.</p>
+        </header>
+
+        <!-- Upload area -->
+        <div class="upload-section" id="drop-zone">
+            <p><strong>Upload JSON File</strong> or drag and drop it here</p>
+            <input type="file" id="file-input" class="file-input" accept=".json">
+            <button class="btn-upload" onclick="document.getElementById('file-input').click()">Browse Files</button>
+            <div id="file-name" style="margin-top: 0.5rem; font-size: 0.85rem; color: #475569;"></div>
+        </div>
+
+        <!-- JSON Editor / Paste Area -->
+        <div class="editor-container">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem;">
+                <label for="json-content">Industry Pollution Data (JSON):</label>
+                <div>
+                    <button class="btn btn-secondary" style="padding: 0.2rem 0.6rem; font-size: 0.8rem;" onclick="loadSample()">Load Sample JSON</button>
+                    <button class="btn btn-secondary" style="padding: 0.2rem 0.6rem; font-size: 0.8rem;" onclick="clearEditor()">Clear</button>
+                </div>
+            </div>
+            <textarea id="json-content" placeholder="Paste or edit pollution load JSON content here..."></textarea>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="actions">
+            <button class="btn btn-validate" id="btn-validate" onclick="validateJSON()">Validate JSON</button>
+            <button class="btn btn-generate" id="btn-generate" onclick="generateReport()">Generate Report</button>
+            <span class="loading-spinner" id="spinner">Processing request...</span>
+        </div>
+
+        <!-- Feedback & Status Display -->
+        <div id="status-box" class="status-box">
+            <h3 id="status-title">Status</h3>
+            <div id="status-content"></div>
+        </div>
+
+        <!-- Download Section -->
+        <div id="download-box" class="download-area">
+            <h3 style="color: var(--success); margin-bottom: 0.25rem;">Report Successfully Generated</h3>
+            <p style="font-size: 0.9rem; color: #475569; margin-bottom: 0.75rem;" id="download-meta">Your formatted, editable DOCX is ready for download.</p>
+            <a href="#" id="download-link" class="btn-download" download>Download DOCX Report</a>
+        </div>
+    </div>
+
+    <script>
+        const jsonArea = document.getElementById('json-content');
+        const fileInput = document.getElementById('file-input');
+        const fileNameDisplay = document.getElementById('file-name');
+        const dropZone = document.getElementById('drop-zone');
+        const statusBox = document.getElementById('status-box');
+        const statusTitle = document.getElementById('status-title');
+        const statusContent = document.getElementById('status-content');
+        const downloadBox = document.getElementById('download-box');
+        const downloadLink = document.getElementById('download-link');
+        const downloadMeta = document.getElementById('download-meta');
+        const spinner = document.getElementById('spinner');
+
+        // Drag and drop handling
+        ['dragenter', 'dragover'].forEach(eventName => {
+            dropZone.addEventListener(eventName, (e) => {
+                e.preventDefault();
+                dropZone.classList.add('dragover');
+            }, false);
+        });
+
+        ['dragleave', 'drop'].forEach(eventName => {
+            dropZone.addEventListener(eventName, (e) => {
+                e.preventDefault();
+                dropZone.classList.remove('dragover');
+            }, false);
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            const dt = e.dataTransfer;
+            const files = dt.files;
+            if (files.length) {
+                handleFile(files[0]);
+            }
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            if (fileInput.files.length) {
+                handleFile(fileInput.files[0]);
+            }
+        });
+
+        function handleFile(file) {
+            if (!file.name.toLowerCase().endsWith('.json')) {
+                showError("Invalid File", ["Please select a file with a .json extension."]);
+                return;
+            }
+            fileNameDisplay.textContent = `Selected: ${file.name} (${(file.size / 1024).toFixed(1)} KB)`;
+            const reader = new FileReader();
+            reader.onload = function(event) {
+                jsonArea.value = event.target.result;
+                hideStatus();
+                hideDownload();
+            };
+            reader.readAsText(file);
+        }
+
+        function clearEditor() {
+            jsonArea.value = '';
+            fileNameDisplay.textContent = '';
+            fileInput.value = '';
+            hideStatus();
+            hideDownload();
+        }
+
+        function showSpinner(show) {
+            if (show) spinner.classList.add('active');
+            else spinner.classList.remove('active');
+        }
+
+        function hideStatus() {
+            statusBox.className = 'status-box';
+            statusContent.innerHTML = '';
+        }
+
+        function hideDownload() {
+            downloadBox.classList.remove('visible');
+        }
+
+        function showSuccess(title, message) {
+            hideDownload();
+            statusBox.className = 'status-box success';
+            statusTitle.textContent = title;
+            statusContent.innerHTML = `<p>${message}</p>`;
+        }
+
+        function showError(title, errors) {
+            hideDownload();
+            statusBox.className = 'status-box error';
+            statusTitle.textContent = title;
+            if (Array.isArray(errors) && errors.length > 0) {
+                let listHtml = '<ul>';
+                errors.forEach(err => {
+                    listHtml += `<li>${escapeHtml(err)}</li>`;
+                });
+                listHtml += '</ul>';
+                statusContent.innerHTML = listHtml;
+            } else {
+                statusContent.innerHTML = `<p>${escapeHtml(errors || 'Unknown error occurred.')}</p>`;
+            }
+        }
+
+        function escapeHtml(string) {
+            return String(string).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+        }
+
+        async function validateJSON() {
+            const content = jsonArea.value.trim();
+            if (!content) {
+                showError("Input Required", ["Please enter or upload JSON content before validating."]);
+                return;
+            }
+
+            hideStatus();
+            hideDownload();
+            showSpinner(true);
+
+            try {
+                const response = await fetch('/api/validate', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({ json_content: content })
+                });
+
+                const res = await response.json();
+                showSpinner(false);
+
+                if (res.valid) {
+                    showSuccess("Validation Successful", res.message || "JSON syntax and structure are fully valid according to the report schema.");
+                } else {
+                    showError(res.error_type || "Validation Errors Found", res.errors);
+                }
+            } catch (err) {
+                showSpinner(false);
+                showError("Network Error", ["Failed to connect to the validation server."]);
+            }
+        }
+
+        async function generateReport() {
+            const content = jsonArea.value.trim();
+            if (!content) {
+                showError("Input Required", ["Please enter or upload JSON content before generating the report."]);
+                return;
+            }
+
+            hideStatus();
+            hideDownload();
+            showSpinner(true);
+
+            try {
+                const response = await fetch('/api/generate', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({ json_content: content })
+                });
+
+                const res = await response.json();
+                showSpinner(false);
+
+                if (res.success) {
+                    downloadLink.href = res.download_url;
+                    downloadMeta.textContent = `Generated file: ${res.filename}`;
+                    downloadBox.classList.add('visible');
+                    showSuccess("Generation Complete", "The document was generated successfully and is ready for download.");
+                } else {
+                    showError(res.error_type || "Generation Failed", res.errors);
+                }
+            } catch (err) {
+                showSpinner(false);
+                showError("System Error", ["An error occurred while generating the document. Please try again."]);
+            }
+        }
+
+        async function loadSample() {
+            showSpinner(true);
+            try {
+                const response = await fetch('/api/sample');
+                const data = await response.json();
+                jsonArea.value = JSON.stringify(data, null, 2);
+                fileNameDisplay.textContent = "Loaded: realistic_industry_report.json";
+                hideStatus();
+                hideDownload();
+            } catch (e) {
+                showError("Load Error", ["Could not load sample JSON."]);
+            } finally {
+                showSpinner(false);
+            }
+        }
+    </script>
+</body>
+</html>

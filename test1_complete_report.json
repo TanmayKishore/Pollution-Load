@@ -1,0 +1,150 @@
+{
+  "report_title": "POLLUTION LOAD ESTIMATION",
+  "report_description": "The pollution load for water, Air and Hazardous waste is estimated considering worst-case scenario.",
+  "wastewater_load": {
+    "applicable": true,
+    "heading": "Waste water pollution Load:",
+    "products": [
+      {
+        "sr_no": "1.",
+        "name": "Reactive Dyes -\nReactive Red ME6BL",
+        "production_mt_per_month": 20,
+        "ww_generation_kl_per_mt": 3.41,
+        "ww_generation_kl_per_day": 2.27,
+        "total_hardness_mg_per_l": 10335,
+        "pollution_load_kg_per_day": 23.46
+      }
+    ],
+    "utilities": [
+      {
+        "sr_no": "2.",
+        "name": "Boiler",
+        "production_mt_per_month": "--",
+        "ww_generation_kl_per_mt": "--",
+        "ww_generation_kl_per_day": 0.62,
+        "total_hardness_mg_per_l": 30,
+        "pollution_load_kg_per_day": 0.02
+      },
+      {
+        "sr_no": "3.",
+        "name": "Cooling",
+        "production_mt_per_month": "--",
+        "ww_generation_kl_per_mt": "--",
+        "ww_generation_kl_per_day": 1.00,
+        "total_hardness_mg_per_l": 48,
+        "pollution_load_kg_per_day": 0.05
+      },
+      {
+        "sr_no": "4.",
+        "name": "Washing",
+        "production_mt_per_month": "--",
+        "ww_generation_kl_per_mt": "--",
+        "ww_generation_kl_per_day": 1.50,
+        "total_hardness_mg_per_l": 2400,
+        "pollution_load_kg_per_day": 3.60
+      }
+    ],
+    "grand_total": {
+      "ww_generation_kl_per_mt": "--",
+      "ww_generation_kl_per_day": 5.39,
+      "total_hardness_mg_per_l": "--",
+      "pollution_load_kg_per_day": 27.13
+    }
+  },
+  "air_pollution_load": {
+    "applicable": true,
+    "heading": "Air Pollution Load:",
+    "subheading": "Qualitative:",
+    "sources": [
+      {
+        "sr_no": "1",
+        "source_name": "Boiler\n(2.0 TPH)\n(Proposed)",
+        "stack_height_m": 30,
+        "working_hours": 24,
+        "apcm": "MCS + Bag filter,\nAdequate Stack\nHeight",
+        "flow_rate_m3_per_sec": 0.589,
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": 150,
+            "emission_load_kg_per_day": 7.63
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": 262,
+            "emission_load_kg_per_day": 13.33
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": 92,
+            "emission_load_kg_per_day": 4.68
+          }
+        ]
+      },
+      {
+        "sr_no": "2",
+        "source_name": "Hot Air\nGenerator for\nSpray Dryer\n(3 Lakh Kcal/hr.)\n(Proposed)",
+        "stack_height_m": 11,
+        "working_hours": 4,
+        "apcm": "MCS",
+        "flow_rate_m3_per_sec": 0.141,
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": 150,
+            "emission_load_kg_per_day": 0.31
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": 262,
+            "emission_load_kg_per_day": 0.53
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": 92,
+            "emission_load_kg_per_day": 0.19
+          }
+        ]
+      }
+    ]
+  },
+  "hazardous_waste_load": {
+    "applicable": true,
+    "heading": "Hazardous waste Pollution Load:",
+    "subsections": [
+      {
+        "type": "process",
+        "title": "1.  From Process:",
+        "applicable": true,
+        "records": [
+          {
+            "sr_no": "1",
+            "product": "Auxiliaries &\nChemicals:\nDyeing\nAuxiliaries",
+            "production_mt_per_month": "350.00",
+            "hazardous_waste_name": "Process\nWaste",
+            "category_schedule": "SCH.I/26.1",
+            "qty_hw_mt_per_mt": "0.005",
+            "qty_hw_mt_per_annum": "21.11"
+          }
+        ]
+      },
+      {
+        "type": "etp",
+        "title": "2.  Hazardous waste from ETP",
+        "applicable": true,
+        "records": [
+          {
+            "sr_no": "1",
+            "treatment_name": "ETP",
+            "hazardous_waste_name": "ETP\nSludge",
+            "category_schedule": "SCH.I/\n35.3",
+            "wastewater_qty_kld": "5.39",
+            "sludge_qty_mt_per_day": "0.11",
+            "sludge_qty_mt_per_kl": "0.02",
+            "sludge_qty_mt_per_year": "40.15 ~ 41"
+          }
+        ]
+      }
+    ]
+  }
+}

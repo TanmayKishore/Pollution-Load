@@ -1,0 +1,666 @@
+{
+  "report_title": "POLLUTION LOAD ESTIMATION - LARGE COMPLEX FACILITY",
+  "report_description": "Comprehensive pollution load calculation representing 20 product lines, 4 utilities, 10 stacks, and multi-stream waste generation.",
+  "wastewater_load": {
+    "applicable": true,
+    "heading": "Waste water pollution Load:",
+    "products": [
+      {
+        "sr_no": "1.",
+        "name": "Chemical Product Special Grade-01",
+        "production_mt_per_month": "22.50",
+        "ww_generation_kl_per_mt": "1.90",
+        "ww_generation_kl_per_day": "2.25",
+        "total_hardness_mg_per_l": "3650",
+        "pollution_load_kg_per_day": "16.75"
+      },
+      {
+        "sr_no": "2.",
+        "name": "Chemical Product Special Grade-02",
+        "production_mt_per_month": "25.00",
+        "ww_generation_kl_per_mt": "2.30",
+        "ww_generation_kl_per_day": "2.40",
+        "total_hardness_mg_per_l": "3800",
+        "pollution_load_kg_per_day": "18.00"
+      },
+      {
+        "sr_no": "3.",
+        "name": "Chemical Product Special Grade-03",
+        "production_mt_per_month": "27.50",
+        "ww_generation_kl_per_mt": "1.50",
+        "ww_generation_kl_per_day": "2.55",
+        "total_hardness_mg_per_l": "3950",
+        "pollution_load_kg_per_day": "19.25"
+      },
+      {
+        "sr_no": "4.",
+        "name": "Chemical Product Special Grade-04",
+        "production_mt_per_month": "30.00",
+        "ww_generation_kl_per_mt": "1.90",
+        "ww_generation_kl_per_day": "2.70",
+        "total_hardness_mg_per_l": "4100",
+        "pollution_load_kg_per_day": "20.50"
+      },
+      {
+        "sr_no": "5.",
+        "name": "Chemical Product Special Grade-05",
+        "production_mt_per_month": "32.50",
+        "ww_generation_kl_per_mt": "2.30",
+        "ww_generation_kl_per_day": "2.85",
+        "total_hardness_mg_per_l": "4250",
+        "pollution_load_kg_per_day": "21.75"
+      },
+      {
+        "sr_no": "6.",
+        "name": "Chemical Product Special Grade-06",
+        "production_mt_per_month": "35.00",
+        "ww_generation_kl_per_mt": "1.50",
+        "ww_generation_kl_per_day": "3.00",
+        "total_hardness_mg_per_l": "4400",
+        "pollution_load_kg_per_day": "23.00"
+      },
+      {
+        "sr_no": "7.",
+        "name": "Chemical Product Special Grade-07",
+        "production_mt_per_month": "37.50",
+        "ww_generation_kl_per_mt": "1.90",
+        "ww_generation_kl_per_day": "3.15",
+        "total_hardness_mg_per_l": "4550",
+        "pollution_load_kg_per_day": "24.25"
+      },
+      {
+        "sr_no": "8.",
+        "name": "Chemical Product Special Grade-08",
+        "production_mt_per_month": "40.00",
+        "ww_generation_kl_per_mt": "2.30",
+        "ww_generation_kl_per_day": "3.30",
+        "total_hardness_mg_per_l": "4700",
+        "pollution_load_kg_per_day": "25.50"
+      },
+      {
+        "sr_no": "9.",
+        "name": "Chemical Product Special Grade-09",
+        "production_mt_per_month": "42.50",
+        "ww_generation_kl_per_mt": "1.50",
+        "ww_generation_kl_per_day": "3.45",
+        "total_hardness_mg_per_l": "4850",
+        "pollution_load_kg_per_day": "26.75"
+      },
+      {
+        "sr_no": "10.",
+        "name": "Chemical Product Special Grade-10",
+        "production_mt_per_month": "45.00",
+        "ww_generation_kl_per_mt": "1.90",
+        "ww_generation_kl_per_day": "3.60",
+        "total_hardness_mg_per_l": "5000",
+        "pollution_load_kg_per_day": "28.00"
+      },
+      {
+        "sr_no": "11.",
+        "name": "Chemical Product Special Grade-11",
+        "production_mt_per_month": "47.50",
+        "ww_generation_kl_per_mt": "2.30",
+        "ww_generation_kl_per_day": "3.75",
+        "total_hardness_mg_per_l": "5150",
+        "pollution_load_kg_per_day": "29.25"
+      },
+      {
+        "sr_no": "12.",
+        "name": "Chemical Product Special Grade-12",
+        "production_mt_per_month": "50.00",
+        "ww_generation_kl_per_mt": "1.50",
+        "ww_generation_kl_per_day": "3.90",
+        "total_hardness_mg_per_l": "5300",
+        "pollution_load_kg_per_day": "30.50"
+      },
+      {
+        "sr_no": "13.",
+        "name": "Chemical Product Special Grade-13",
+        "production_mt_per_month": "52.50",
+        "ww_generation_kl_per_mt": "1.90",
+        "ww_generation_kl_per_day": "4.05",
+        "total_hardness_mg_per_l": "5450",
+        "pollution_load_kg_per_day": "31.75"
+      },
+      {
+        "sr_no": "14.",
+        "name": "Chemical Product Special Grade-14",
+        "production_mt_per_month": "55.00",
+        "ww_generation_kl_per_mt": "2.30",
+        "ww_generation_kl_per_day": "4.20",
+        "total_hardness_mg_per_l": "5600",
+        "pollution_load_kg_per_day": "33.00"
+      },
+      {
+        "sr_no": "15.",
+        "name": "Chemical Product Special Grade-15",
+        "production_mt_per_month": "57.50",
+        "ww_generation_kl_per_mt": "1.50",
+        "ww_generation_kl_per_day": "4.35",
+        "total_hardness_mg_per_l": "5750",
+        "pollution_load_kg_per_day": "34.25"
+      },
+      {
+        "sr_no": "16.",
+        "name": "Chemical Product Special Grade-16",
+        "production_mt_per_month": "60.00",
+        "ww_generation_kl_per_mt": "1.90",
+        "ww_generation_kl_per_day": "4.50",
+        "total_hardness_mg_per_l": "5900",
+        "pollution_load_kg_per_day": "35.50"
+      },
+      {
+        "sr_no": "17.",
+        "name": "Chemical Product Special Grade-17",
+        "production_mt_per_month": "62.50",
+        "ww_generation_kl_per_mt": "2.30",
+        "ww_generation_kl_per_day": "4.65",
+        "total_hardness_mg_per_l": "6050",
+        "pollution_load_kg_per_day": "36.75"
+      },
+      {
+        "sr_no": "18.",
+        "name": "Chemical Product Special Grade-18",
+        "production_mt_per_month": "65.00",
+        "ww_generation_kl_per_mt": "1.50",
+        "ww_generation_kl_per_day": "4.80",
+        "total_hardness_mg_per_l": "6200",
+        "pollution_load_kg_per_day": "38.00"
+      },
+      {
+        "sr_no": "19.",
+        "name": "Chemical Product Special Grade-19",
+        "production_mt_per_month": "67.50",
+        "ww_generation_kl_per_mt": "1.90",
+        "ww_generation_kl_per_day": "4.95",
+        "total_hardness_mg_per_l": "6350",
+        "pollution_load_kg_per_day": "39.25"
+      },
+      {
+        "sr_no": "20.",
+        "name": "Chemical Product Special Grade-20",
+        "production_mt_per_month": "70.00",
+        "ww_generation_kl_per_mt": "2.30",
+        "ww_generation_kl_per_day": "5.10",
+        "total_hardness_mg_per_l": "6500",
+        "pollution_load_kg_per_day": "40.50"
+      }
+    ],
+    "utilities": [
+      {
+        "sr_no": "21.",
+        "name": "High Pressure Boiler",
+        "production_mt_per_month": "--",
+        "ww_generation_kl_per_mt": "--",
+        "ww_generation_kl_per_day": "3.50",
+        "total_hardness_mg_per_l": "45",
+        "pollution_load_kg_per_day": "0.15"
+      },
+      {
+        "sr_no": "22.",
+        "name": "Cooling Tower Recirculation",
+        "production_mt_per_month": "--",
+        "ww_generation_kl_per_mt": "--",
+        "ww_generation_kl_per_day": "5.00",
+        "total_hardness_mg_per_l": "60",
+        "pollution_load_kg_per_day": "0.30"
+      },
+      {
+        "sr_no": "23.",
+        "name": "Reactor & Equipment Washing",
+        "production_mt_per_month": "--",
+        "ww_generation_kl_per_mt": "--",
+        "ww_generation_kl_per_day": "4.20",
+        "total_hardness_mg_per_l": "1800",
+        "pollution_load_kg_per_day": "7.56"
+      },
+      {
+        "sr_no": "24.",
+        "name": "Scrubber Blowdown",
+        "production_mt_per_month": "--",
+        "ww_generation_kl_per_mt": "--",
+        "ww_generation_kl_per_day": "2.80",
+        "total_hardness_mg_per_l": "950",
+        "pollution_load_kg_per_day": "2.66"
+      }
+    ],
+    "grand_total": {
+      "ww_generation_kl_per_mt": "--",
+      "ww_generation_kl_per_day": "78.45",
+      "total_hardness_mg_per_l": "--",
+      "pollution_load_kg_per_day": "432.80"
+    }
+  },
+  "air_pollution_load": {
+    "applicable": true,
+    "heading": "Air Pollution Load:",
+    "subheading": "Qualitative:",
+    "sources": [
+      {
+        "sr_no": "1",
+        "source_name": "Process Vent #01\n(Attached to Reactor Unit R-101)",
+        "stack_height_m": "25",
+        "working_hours": "12",
+        "apcm": "Two-stage Acid/Alkali Scrubber + Demister #1",
+        "flow_rate_m3_per_sec": "0.395",
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": "105",
+            "emission_load_kg_per_day": "4.60"
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": "160",
+            "emission_load_kg_per_day": "9.10"
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": "83",
+            "emission_load_kg_per_day": "3.30"
+          }
+        ]
+      },
+      {
+        "sr_no": "2",
+        "source_name": "Process Vent #02\n(Attached to Reactor Unit R-102)",
+        "stack_height_m": "30",
+        "working_hours": "24",
+        "apcm": "Two-stage Acid/Alkali Scrubber + Demister #2",
+        "flow_rate_m3_per_sec": "0.440",
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": "110",
+            "emission_load_kg_per_day": "5.00"
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": "170",
+            "emission_load_kg_per_day": "9.70"
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": "86",
+            "emission_load_kg_per_day": "3.50"
+          }
+        ]
+      },
+      {
+        "sr_no": "3",
+        "source_name": "Process Vent #03\n(Attached to Reactor Unit R-103)",
+        "stack_height_m": "35",
+        "working_hours": "12",
+        "apcm": "Two-stage Acid/Alkali Scrubber + Demister #3",
+        "flow_rate_m3_per_sec": "0.485",
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": "115",
+            "emission_load_kg_per_day": "5.40"
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": "180",
+            "emission_load_kg_per_day": "10.30"
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": "89",
+            "emission_load_kg_per_day": "3.70"
+          }
+        ]
+      },
+      {
+        "sr_no": "4",
+        "source_name": "Process Vent #04\n(Attached to Reactor Unit R-104)",
+        "stack_height_m": "20",
+        "working_hours": "24",
+        "apcm": "Two-stage Acid/Alkali Scrubber + Demister #4",
+        "flow_rate_m3_per_sec": "0.530",
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": "120",
+            "emission_load_kg_per_day": "5.80"
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": "190",
+            "emission_load_kg_per_day": "10.90"
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": "92",
+            "emission_load_kg_per_day": "3.90"
+          }
+        ]
+      },
+      {
+        "sr_no": "5",
+        "source_name": "Process Vent #05\n(Attached to Reactor Unit R-105)",
+        "stack_height_m": "25",
+        "working_hours": "12",
+        "apcm": "Two-stage Acid/Alkali Scrubber + Demister #5",
+        "flow_rate_m3_per_sec": "0.575",
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": "125",
+            "emission_load_kg_per_day": "6.20"
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": "200",
+            "emission_load_kg_per_day": "11.50"
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": "95",
+            "emission_load_kg_per_day": "4.10"
+          }
+        ]
+      },
+      {
+        "sr_no": "6",
+        "source_name": "Process Vent #06\n(Attached to Reactor Unit R-106)",
+        "stack_height_m": "30",
+        "working_hours": "24",
+        "apcm": "Two-stage Acid/Alkali Scrubber + Demister #6",
+        "flow_rate_m3_per_sec": "0.620",
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": "130",
+            "emission_load_kg_per_day": "6.60"
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": "210",
+            "emission_load_kg_per_day": "12.10"
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": "98",
+            "emission_load_kg_per_day": "4.30"
+          }
+        ]
+      },
+      {
+        "sr_no": "7",
+        "source_name": "Process Vent #07\n(Attached to Reactor Unit R-107)",
+        "stack_height_m": "35",
+        "working_hours": "12",
+        "apcm": "Two-stage Acid/Alkali Scrubber + Demister #7",
+        "flow_rate_m3_per_sec": "0.665",
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": "135",
+            "emission_load_kg_per_day": "7.00"
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": "220",
+            "emission_load_kg_per_day": "12.70"
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": "101",
+            "emission_load_kg_per_day": "4.50"
+          }
+        ]
+      },
+      {
+        "sr_no": "8",
+        "source_name": "Process Vent #08\n(Attached to Reactor Unit R-108)",
+        "stack_height_m": "20",
+        "working_hours": "24",
+        "apcm": "Two-stage Acid/Alkali Scrubber + Demister #8",
+        "flow_rate_m3_per_sec": "0.710",
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": "140",
+            "emission_load_kg_per_day": "7.40"
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": "230",
+            "emission_load_kg_per_day": "13.30"
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": "104",
+            "emission_load_kg_per_day": "4.70"
+          }
+        ]
+      },
+      {
+        "sr_no": "9",
+        "source_name": "Process Vent #09\n(Attached to Reactor Unit R-109)",
+        "stack_height_m": "25",
+        "working_hours": "12",
+        "apcm": "Two-stage Acid/Alkali Scrubber + Demister #9",
+        "flow_rate_m3_per_sec": "0.755",
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": "145",
+            "emission_load_kg_per_day": "7.80"
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": "240",
+            "emission_load_kg_per_day": "13.90"
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": "107",
+            "emission_load_kg_per_day": "4.90"
+          }
+        ]
+      },
+      {
+        "sr_no": "10",
+        "source_name": "Process Vent #10\n(Attached to Reactor Unit R-110)",
+        "stack_height_m": "30",
+        "working_hours": "24",
+        "apcm": "Two-stage Acid/Alkali Scrubber + Demister #10",
+        "flow_rate_m3_per_sec": "0.800",
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": "150",
+            "emission_load_kg_per_day": "8.20"
+          },
+          {
+            "pollutant_name": "SO2",
+            "emission_mg_per_nm3": "250",
+            "emission_load_kg_per_day": "14.50"
+          },
+          {
+            "pollutant_name": "NOx",
+            "emission_mg_per_nm3": "110",
+            "emission_load_kg_per_day": "5.10"
+          }
+        ]
+      }
+    ]
+  },
+  "hazardous_waste_load": {
+    "applicable": true,
+    "heading": "Hazardous waste Pollution Load:",
+    "subsections": [
+      {
+        "type": "process",
+        "title": "1.  From Process:",
+        "applicable": true,
+        "records": [
+          {
+            "sr_no": "1",
+            "product": "Intermediates Stream #1",
+            "production_mt_per_month": "110.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #1",
+            "category_schedule": "SCH.I / 21.1",
+            "qty_hw_mt_per_mt": "0.0060",
+            "qty_hw_mt_per_annum": "14.30"
+          },
+          {
+            "sr_no": "2",
+            "product": "Intermediates Stream #2",
+            "production_mt_per_month": "120.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #2",
+            "category_schedule": "SCH.I / 22.1",
+            "qty_hw_mt_per_mt": "0.0070",
+            "qty_hw_mt_per_annum": "16.10"
+          },
+          {
+            "sr_no": "3",
+            "product": "Intermediates Stream #3",
+            "production_mt_per_month": "130.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #3",
+            "category_schedule": "SCH.I / 23.1",
+            "qty_hw_mt_per_mt": "0.0080",
+            "qty_hw_mt_per_annum": "17.90"
+          },
+          {
+            "sr_no": "4",
+            "product": "Intermediates Stream #4",
+            "production_mt_per_month": "140.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #4",
+            "category_schedule": "SCH.I / 24.1",
+            "qty_hw_mt_per_mt": "0.0090",
+            "qty_hw_mt_per_annum": "19.70"
+          },
+          {
+            "sr_no": "5",
+            "product": "Intermediates Stream #5",
+            "production_mt_per_month": "150.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #5",
+            "category_schedule": "SCH.I / 25.1",
+            "qty_hw_mt_per_mt": "0.0100",
+            "qty_hw_mt_per_annum": "21.50"
+          },
+          {
+            "sr_no": "6",
+            "product": "Intermediates Stream #6",
+            "production_mt_per_month": "160.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #6",
+            "category_schedule": "SCH.I / 26.1",
+            "qty_hw_mt_per_mt": "0.0110",
+            "qty_hw_mt_per_annum": "23.30"
+          },
+          {
+            "sr_no": "7",
+            "product": "Intermediates Stream #7",
+            "production_mt_per_month": "170.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #7",
+            "category_schedule": "SCH.I / 27.1",
+            "qty_hw_mt_per_mt": "0.0120",
+            "qty_hw_mt_per_annum": "25.10"
+          },
+          {
+            "sr_no": "8",
+            "product": "Intermediates Stream #8",
+            "production_mt_per_month": "180.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #8",
+            "category_schedule": "SCH.I / 28.1",
+            "qty_hw_mt_per_mt": "0.0130",
+            "qty_hw_mt_per_annum": "26.90"
+          },
+          {
+            "sr_no": "9",
+            "product": "Intermediates Stream #9",
+            "production_mt_per_month": "190.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #9",
+            "category_schedule": "SCH.I / 29.1",
+            "qty_hw_mt_per_mt": "0.0140",
+            "qty_hw_mt_per_annum": "28.70"
+          },
+          {
+            "sr_no": "10",
+            "product": "Intermediates Stream #10",
+            "production_mt_per_month": "200.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #10",
+            "category_schedule": "SCH.I / 20.1",
+            "qty_hw_mt_per_mt": "0.0150",
+            "qty_hw_mt_per_annum": "30.50"
+          },
+          {
+            "sr_no": "11",
+            "product": "Intermediates Stream #11",
+            "production_mt_per_month": "210.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #11",
+            "category_schedule": "SCH.I / 21.1",
+            "qty_hw_mt_per_mt": "0.0160",
+            "qty_hw_mt_per_annum": "32.30"
+          },
+          {
+            "sr_no": "12",
+            "product": "Intermediates Stream #12",
+            "production_mt_per_month": "220.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #12",
+            "category_schedule": "SCH.I / 22.1",
+            "qty_hw_mt_per_mt": "0.0170",
+            "qty_hw_mt_per_annum": "34.10"
+          },
+          {
+            "sr_no": "13",
+            "product": "Intermediates Stream #13",
+            "production_mt_per_month": "230.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #13",
+            "category_schedule": "SCH.I / 23.1",
+            "qty_hw_mt_per_mt": "0.0180",
+            "qty_hw_mt_per_annum": "35.90"
+          },
+          {
+            "sr_no": "14",
+            "product": "Intermediates Stream #14",
+            "production_mt_per_month": "240.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #14",
+            "category_schedule": "SCH.I / 24.1",
+            "qty_hw_mt_per_mt": "0.0190",
+            "qty_hw_mt_per_annum": "37.70"
+          },
+          {
+            "sr_no": "15",
+            "product": "Intermediates Stream #15",
+            "production_mt_per_month": "250.00",
+            "hazardous_waste_name": "Organic Spent Solvent / Residue #15",
+            "category_schedule": "SCH.I / 25.1",
+            "qty_hw_mt_per_mt": "0.0200",
+            "qty_hw_mt_per_annum": "39.50"
+          }
+        ]
+      },
+      {
+        "type": "etp",
+        "title": "2.  Hazardous waste from ETP",
+        "applicable": true,
+        "records": [
+          {
+            "sr_no": "1",
+            "treatment_name": "ETP Primary Physicochemical",
+            "hazardous_waste_name": "Chemical Sludge",
+            "category_schedule": "SCH.I / 35.3",
+            "wastewater_qty_kld": "78.45",
+            "sludge_qty_mt_per_day": "1.57",
+            "sludge_qty_mt_per_kl": "0.02",
+            "sludge_qty_mt_per_year": "573.05 ~ 575"
+          },
+          {
+            "sr_no": "2",
+            "treatment_name": "Biological Treatment (Activated Sludge)",
+            "hazardous_waste_name": "Bio-Sludge",
+            "category_schedule": "SCH.I / 35.3",
+            "wastewater_qty_kld": "65.00",
+            "sludge_qty_mt_per_day": "0.65",
+            "sludge_qty_mt_per_kl": "0.01",
+            "sludge_qty_mt_per_year": "237.25 ~ 240"
+          }
+        ]
+      }
+    ]
+  }
+}

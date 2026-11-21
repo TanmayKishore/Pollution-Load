@@ -1,0 +1,40 @@
+{
+  "report_title": "POLLUTION LOAD ESTIMATION",
+  "report_description": "The pollution load for water, Air and Hazardous waste is estimated considering worst-case scenario.",
+  "wastewater_load": {
+    "applicable": false,
+    "heading": "Waste water pollution Load:",
+    "products": [],
+    "utilities": [],
+    "grand_total": null
+  },
+  "air_pollution_load": {
+    "applicable": false,
+    "heading": "Air Pollution Load:",
+    "subheading": "Qualitative:",
+    "sources": []
+  },
+  "hazardous_waste_load": {
+    "applicable": false,
+    "heading": "Hazardous waste Pollution Load:",
+    "subsections": [
+      {
+        "type": "process",
+        "title": "1.  From Process:",
+        "applicable": false,
+        "records": []
+      },
+      {
+        "type": "etp",
+        "title": "2.  Hazardous waste from ETP",
+        "applicable": false,
+        "records": []
+      }
+    ]
+  },
+  "_approval_metadata": {
+    "approved_by": "Lead EIA Reviewer",
+    "approval_timestamp": "2026-11-21T14:22:43.456410",
+    "status": "APPROVED"
+  }
+}

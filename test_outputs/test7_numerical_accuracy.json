@@ -1,0 +1,62 @@
+{
+  "report_title": "POLLUTION LOAD ESTIMATION",
+  "wastewater_load": {
+    "applicable": true,
+    "products": [
+      {
+        "sr_no": "1.",
+        "name": "Precision Test Compound - Range & High Decimals",
+        "production_mt_per_month": "0.00045",
+        "ww_generation_kl_per_mt": "12345.6789",
+        "ww_generation_kl_per_day": "0.0001",
+        "total_hardness_mg_per_l": "0.05 ~ 0.15",
+        "pollution_load_kg_per_day": "0.000003"
+      }
+    ],
+    "grand_total": {
+      "ww_generation_kl_per_day": "< 0.001",
+      "pollution_load_kg_per_day": "0.000003"
+    }
+  },
+  "air_pollution_load": {
+    "applicable": true,
+    "sources": [
+      {
+        "sr_no": "1",
+        "source_name": "Micronizer Vent",
+        "stack_height_m": "15.5",
+        "working_hours": "0.5 ~ 1.5",
+        "apcm": "HEPA Filter (99.97% efficiency)",
+        "flow_rate_m3_per_sec": "0.0085",
+        "pollutants": [
+          {
+            "pollutant_name": "PM",
+            "emission_mg_per_nm3": "< 10.0",
+            "emission_load_kg_per_day": "0.0004"
+          }
+        ]
+      }
+    ]
+  },
+  "hazardous_waste_load": {
+    "applicable": true,
+    "subsections": [
+      {
+        "type": "etp",
+        "title": "2.  Hazardous waste from ETP",
+        "records": [
+          {
+            "sr_no": "1",
+            "treatment_name": "Zero Liquid Discharge (MVR + ATFD)",
+            "hazardous_waste_name": "ATFD Salt",
+            "category_schedule": "SCH.I / 35.3",
+            "wastewater_qty_kld": "0.0001",
+            "sludge_qty_mt_per_day": "0.00005",
+            "sludge_qty_mt_per_kl": "0.0005",
+            "sludge_qty_mt_per_year": "0.018 ~ 0.02"
+          }
+        ]
+      }
+    ]
+  }
+}

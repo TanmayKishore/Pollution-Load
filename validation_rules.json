@@ -1,0 +1,72 @@
+{
+  "units": {
+    "production": ["MT/Month", "MT/Day", "MT/Annum", "TPD", "TPM", "TPA", "Kg/Day"],
+    "wastewater_specific_generation": ["KL/MT", "KL/Day", "M3/MT", "L/Kg"],
+    "wastewater_flow": ["KL/Day", "KLD", "m3/day", "m3/hr", "L/day"],
+    "concentration": ["mg/L", "mg/l", "ppm", "mg/Nm3", "mg/Nm³", "ug/m3"],
+    "pollution_load": ["KG/Day", "Kg/day", "kg/d", "MT/Day", "MT/Year", "T/day"],
+    "stack_height": ["m", "meter", "meters", "ft"],
+    "working_hours": ["hrs", "hours", "hrs/day", "hr/day", "h/d"],
+    "flue_gas_flow": ["m3/Sec", "m³/Sec", "Nm3/hr", "m3/hr", "m3/min"],
+    "hazardous_waste_specific": ["MT/MT", "Kg/MT", "MT/KL"],
+    "hazardous_waste_quantity": ["MT/Annum", "MT/Year", "MT/Day", "TPA", "TPD", "Kg/Day"]
+  },
+  "permissible_ranges": {
+    "stack_height_m": {
+      "min": 1.0,
+      "max": 150.0,
+      "description": "Industrial stack height typically ranges between 1m and 150m."
+    },
+    "working_hours": {
+      "min": 0.1,
+      "max": 24.0,
+      "description": "Daily operational working hours must be between 0.1 and 24 hours."
+    },
+    "ww_generation_kl_per_day": {
+      "min": 0.0,
+      "max": 100000.0,
+      "description": "Daily industrial wastewater flow."
+    },
+    "pollution_load_kg_per_day": {
+      "min": 0.0,
+      "max": 500000.0,
+      "description": "Daily pollutant discharge mass load."
+    }
+  },
+  "dependencies": {
+    "wastewater_product_requires_generation": {
+      "trigger_field": "production_mt_per_month",
+      "required_field": "ww_generation_kl_per_day",
+      "severity": "WARNING",
+      "message": "When production quantity is supplied, daily wastewater generation is expected."
+    },
+    "air_source_requires_pollutants": {
+      "trigger_field": "source_name",
+      "required_field": "pollutants",
+      "severity": "INVALID",
+      "message": "An air emission stack or source must have at least one pollutant defined."
+    },
+    "pollutant_requires_emission_concentration": {
+      "trigger_field": "pollutant_name",
+      "required_field": "emission_mg_per_nm3",
+      "severity": "WARNING",
+      "message": "A pollutant row should specify emission concentration if available."
+    }
+  },
+  "uniqueness_keys": {
+    "wastewater_products": ["name"],
+    "wastewater_utilities": ["name"],
+    "air_sources": ["source_name"],
+    "air_pollutants_per_source": ["pollutant_name"],
+    "hazardous_waste_process": ["product", "hazardous_waste_name"],
+    "hazardous_waste_etp": ["treatment_name", "hazardous_waste_name"]
+  },
+  "cross_field_rules": {
+    "wastewater_daily_vs_specific": {
+      "enabled": true,
+      "description": "Flag large discrepancy between production * specific generation vs daily flow if both are provided (assuming ~30 days/month).",
+      "tolerance_ratio": 0.5,
+      "severity": "WARNING"
+    }
+  }
+}

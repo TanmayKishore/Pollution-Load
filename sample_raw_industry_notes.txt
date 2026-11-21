@@ -1,0 +1,29 @@
+ENVIRONMENTAL IMPACT ASSESSMENT (EIA) FIELD SURVEY NOTES
+FACILITY: Apex Specialty Chemicals & Dye Manufacturing Pvt. Ltd.
+LOCATION: GIDC Industrial Estate, Ankleshwar, Gujarat
+
+1. MANUFACTURING PRODUCTS & PROCESS EFFLUENT:
+- Product Line 1: Reactive Dyes (Reactive Red ME6BL) with production capacity of 20.00 MT/Month. Specific wastewater generation is 3.41 KL/MT, yielding daily wastewater generation of 2.27 KL/Day. Total Hardness measured in effluent stream is 10335 mg/L, and estimated organic pollution load is 23.46 KG/Day.
+- Product Line 2: Disperse Blue 2BLN manufactured at 15.50 MT/Month. Generates 1.47 KL/Day of trade effluent with Total Hardness of 4200 mg/L and pollution load of 6.17 KG/Day.
+
+2. UTILITIES EFFLUENT STREAMS:
+- Steam Boiler Blowdown: Discharges 0.62 KL/Day of wastewater with Total Hardness of 30 mg/L and pollution load of 0.02 KG/Day.
+- Cooling Tower Bleed-off: Continuous blowdown volume of 1.00 KL/Day having Total Hardness of 48 mg/L and pollution load of 0.05 KG/Day.
+- Equipment & Plant Floor Washing: Intermittent washwater volume of 1.50 KL/Day with Total Hardness of 2400 mg/L and pollution load of 3.60 KG/Day.
+
+3. AIR EMISSION SOURCES & STACKS:
+- Stack 1: Attached to Industrial Steam Boiler (Capacity 2.0 TPH, proposed). Stack height is 30 meters above ground level, operating 24 hours per day. Air Pollution Control Measure (APCM) installed is Multi-Cyclone Separator (MCS) followed by Bag filter and adequate stack height. Flue gas flow rate is 0.589 m3/Sec. Monitored pollutant concentrations:
+  * PM: 150 mg/Nm3 (Emission load = 7.63 Kg/day)
+  * SO2: 262 mg/Nm3 (Emission load = 13.33 Kg/day)
+  * NOx: 92 mg/Nm3 (Emission load = 4.68 Kg/day)
+- Stack 2: Attached to Hot Air Generator for Spray Dryer (Capacity 3 Lakh Kcal/hr, proposed). Stack height is 11 meters, operating 4 hours daily with Multi Cyclone Separator (MCS). Flue gas flow rate is 0.141 m3/Sec:
+  * PM: 150 mg/Nm3 (Emission load = 0.31 Kg/day)
+  * SO2: 262 mg/Nm3 (Emission load = 0.53 Kg/day)
+  * NOx: 92 mg/Nm3 (Emission load = 0.19 Kg/day)
+- Stack 3: Standby DG Set (500 kVA). Stack height 4.5 meters, operating 1.0 hours daily with acoustic enclosure:
+  * PM: 75 mg/Nm3 (Emission load = 0.01 Kg/day)
+
+4. HAZARDOUS WASTE STREAMS:
+- Process Waste: Originating from chemical synthesis of dyeing auxiliaries (350.00 MT/Month production), generating 21.11 MT/Annum of solid chemical waste categorized under Schedule I / Category 26.1 (specific generation = 0.005 MT/MT).
+- ETP Sludge: Effluent Treatment Plant primary and secondary biological treatment units treat 7.41 KLD wastewater, producing 0.15 MT/Day (0.02 MT/KL) of dewatered sludge, totaling 54.75 ~ 55 MT/YEAR under Schedule I / Category 35.3.
+- Used Lubricating Oil: Generated from DG Set & mechanical pumps maintenance, generating 1.50 MT/Year under Schedule I / Category 5.1, disposed via registered recyclers.

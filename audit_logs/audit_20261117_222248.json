@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-11-17T22:22:48.955631",
+  "reviewer": "Environmental Auditor A",
+  "reason": "Corrected non-numeric stack height to 30.0m",
+  "original_snapshot": {
+    "air_pollution_load": {
+      "applicable": true,
+      "sources": [
+        {
+          "source_name": "Boiler",
+          "stack_height_m": "invalid"
+        }
+      ]
+    }
+  },
+  "corrected_snapshot": {
+    "air_pollution_load": {
+      "applicable": true,
+      "sources": [
+        {
+          "source_name": "Boiler",
+          "stack_height_m": 30.0,
+          "pollutants": [
+            {
+              "pollutant_name": "PM",
+              "emission_mg_per_nm3": 150
+            }
+          ],
+          "_source_trace": "Stack height measured 30m"
+        }
+      ]
+    }
+  },
+  "post_correction_status": "VALID",
+  "validation_report": {
+    "overall_status": "VALID",
+    "counts": {
+      "VALID": 0,
+      "INVALID": 0,
+      "WARNING": 0,
+      "UNVERIFIABLE": 0,
+      "MISSING": 0
+    },
+    "total_issues": 0,
+    "issues": []
+  }
+}
